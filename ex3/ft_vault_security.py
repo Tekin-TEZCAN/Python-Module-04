@@ -7,7 +7,7 @@
 #   By: ttezcan <ttezcan@student.42istanbul.com.tr> +#+  +:+       +#+        #
 #                                                 +#+#+#+#+#+   +#+           #
 #   Created: 2026/07/30 19:04:51 by ttezcan            #+#    #+#             #
-#   Updated: 2026/07/30 19:05:17 by ttezcan           ###   ########.fr       #
+#   Updated: 2026/07/30 19:12:00 by ttezcan           ###   ########.fr       #
 #                                                                             #
 # *************************************************************************** #
 
@@ -41,7 +41,7 @@ def main() -> None:
     print("Using 'secure_archive' to read from a nonexistent file:")
     print(f"{secure_archive('/not/existing/file')}\n")
     print("Using 'secure_archive' to read from an inaccessible file:")
-    print(f"{secure_archive('/etc/master.passwd')}\n")
+    print(f"{secure_archive('/etc/shadow')}\n")
     print("Using 'secure_archive' to read from a regular file:")
     data = secure_archive("ancient_fragment.txt")
     print(f"{data}\n")
