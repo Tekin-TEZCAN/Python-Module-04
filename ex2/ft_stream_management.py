@@ -1,4 +1,16 @@
 #!/usr/bin/env python3
+# *************************************************************************** #
+#                                                                             #
+#                                                         :::      ::::::::   #
+#   ft_stream_management.py                             :+:      :+:    :+:   #
+#                                                     +:+ +:+         +:+     #
+#   By: ttezcan <ttezcan@student.42istanbul.com.tr> +#+  +:+       +#+        #
+#                                                 +#+#+#+#+#+   +#+           #
+#   Created: 2026/07/30 19:04:47 by ttezcan            #+#    #+#             #
+#   Updated: 2026/07/30 19:04:49 by ttezcan           ###   ########.fr       #
+#                                                                             #
+# *************************************************************************** #
+
 
 import sys
 import typing
@@ -30,11 +42,17 @@ def main() -> None:
             save_file_name = sys.stdin.readline().rstrip("\n")
         except FileNotFoundError as fnfe:
             print(
-                f"[STDERR] Error opening file '{argv_list[1]}': {fnfe}\n", file=sys.stderr, end="")
+                f"[STDERR] Error opening file '{argv_list[1]}': {fnfe}\n",
+                file=sys.stderr,
+                end="",
+            )
             return
         except PermissionError as pe:
             print(
-                f"[STDERR] Error opening file '{argv_list[1]}': {pe}\n", file=sys.stderr, end="")
+                f"[STDERR] Error opening file '{argv_list[1]}': {pe}\n",
+                file=sys.stderr,
+                end="",
+            )
             return
         try:
             if save_file_name == "":
@@ -48,10 +66,18 @@ def main() -> None:
                 new_file.close()
         except FileNotFoundError as fnfe:
             print(
-                f"[STDERR] Error opening file '{save_file_name}': {fnfe}\nData not saved.", file=sys.stderr, end="")
+                f"[STDERR] Error opening file '{save_file_name}': "
+                f"{fnfe}\nData not saved.",
+                file=sys.stderr,
+                end="",
+            )
         except PermissionError as pe:
             print(
-                f"[STDERR] Error opening file '{save_file_name}': {pe}\nData not saved.", file=sys.stderr, end="")
+                f"[STDERR] Error opening file '{save_file_name}': "
+                f"{pe}\nData not saved.",
+                file=sys.stderr,
+                end="",
+            )
 
 
 if __name__ == "__main__":
